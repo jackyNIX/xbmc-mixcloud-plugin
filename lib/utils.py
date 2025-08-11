@@ -33,6 +33,7 @@ import xbmcaddon
 import xbmcplugin
 import re
 import traceback
+import xbmcvfs
 
 
 
@@ -56,7 +57,7 @@ class Utils:
     # icons
     @staticmethod
     def getIcon(iconname):
-        return xbmc.translatePath(os.path.join(__addon__.getAddonInfo('path'), 'resources', 'icons', iconname))
+        return xbmcvfs.translatePath(os.path.join(__addon__.getAddonInfo('path'), 'resources', 'icons', iconname))
 
 
 
